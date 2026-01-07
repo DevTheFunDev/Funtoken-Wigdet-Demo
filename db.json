@@ -1,0 +1,150 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "FUN Gaming Hoodie",
+      "description": "Premium quality hoodie with FunToken logo. Perfect for late-night gaming sessions.",
+      "category": "hoodies",
+      "priceUSD": 1.00,
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Black", "Pink", "Purple"],
+      "stock": 50,
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Crypto Queen T-Shirt",
+      "description": "Stylish t-shirt for the crypto queens out there. Soft cotton blend.",
+      "category": "tshirts",
+      "priceUSD": 1.00,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop",
+      "sizes": ["XS", "S", "M", "L"],
+      "colors": ["Pink", "White", "Black"],
+      "stock": 100,
+      "featured": true
+    },
+    {
+      "id": 3,
+      "name": "HODL Joggers",
+      "description": "Comfortable joggers with HODL embroidery. Diamond hands approved.",
+      "category": "pants",
+      "priceUSD": 1.00,
+      "image": "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=400&h=400&fit=crop",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": ["Gray", "Black", "Navy"],
+      "stock": 75,
+      "featured": false
+    },
+    {
+      "id": 4,
+      "name": "To The Moon Cap",
+      "description": "Snapback cap with rocket embroidery. Adjustable fit for all.",
+      "category": "accessories",
+      "priceUSD": 1.00,
+      "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400&h=400&fit=crop",
+      "sizes": ["One Size"],
+      "colors": ["Black", "White", "Pink"],
+      "stock": 200,
+      "featured": true
+    },
+    {
+      "id": 5,
+      "name": "DeFi Denim Jacket",
+      "description": "Classic denim jacket with crypto patches. Street style meets blockchain.",
+      "category": "jackets",
+      "priceUSD": 1.00,
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=400&fit=crop",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Blue", "Black"],
+      "stock": 30,
+      "featured": false
+    },
+    {
+      "id": 6,
+      "name": "GameFi Graphic Tee",
+      "description": "Bold graphic tee celebrating GameFi culture. Limited edition design.",
+      "category": "tshirts",
+      "priceUSD": 1.00,
+      "image": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=400&h=400&fit=crop",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Black", "Neon Pink", "Electric Blue"],
+      "stock": 60,
+      "featured": true
+    },
+    {
+      "id": 7,
+      "name": "Blockchain Beanie",
+      "description": "Cozy knit beanie with blockchain pattern. Stay warm, stay crypto.",
+      "category": "accessories",
+      "priceUSD": 1.00,
+      "image": "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?w=400&h=400&fit=crop",
+      "sizes": ["One Size"],
+      "colors": ["Black", "Gray", "Pink"],
+      "stock": 150,
+      "featured": false
+    },
+    {
+      "id": 8,
+      "name": "XFUN Workout Set",
+      "description": "Athletic set for the active crypto enthusiast. Moisture-wicking fabric.",
+      "category": "activewear",
+      "priceUSD": 1.00,
+      "image": "https://images.unsplash.com/photo-1518459031867-a89b944bffe4?w=400&h=400&fit=crop",
+      "sizes": ["XS", "S", "M", "L", "XL"],
+      "colors": ["Pink", "Black", "Purple"],
+      "stock": 40,
+      "featured": true
+    },
+    {
+      "id": 9,
+      "name": "Web3 Windbreaker",
+      "description": "Lightweight windbreaker with reflective Web3 graphics. Future-ready.",
+      "category": "jackets",
+      "priceUSD": 1.00,
+      "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=400&fit=crop",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Holographic", "Black", "White"],
+      "stock": 25,
+      "featured": false
+    },
+    {
+      "id": 10,
+      "name": "FUN Socks Pack",
+      "description": "3-pack of fun crypto-themed socks. Comfort meets style.",
+      "category": "accessories",
+      "priceUSD": 1.00,
+      "image": "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=400&h=400&fit=crop",
+      "sizes": ["S/M", "L/XL"],
+      "colors": ["Mixed Pack"],
+      "stock": 300,
+      "featured": false
+    },
+    {
+      "id": 11,
+      "name": "Metaverse Dress",
+      "description": "Elegant dress with digital art print. Perfect for crypto galas.",
+      "category": "dresses",
+      "priceUSD": 1.00,
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=400&fit=crop",
+      "sizes": ["XS", "S", "M", "L"],
+      "colors": ["Galaxy Print", "Pink", "Black"],
+      "stock": 35,
+      "featured": true
+    },
+    {
+      "id": 12,
+      "name": "Staking Shorts",
+      "description": "Casual shorts with crypto embroidery. Perfect for summer.",
+      "category": "pants",
+      "priceUSD": 1.00,
+      "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=400&h=400&fit=crop",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Khaki", "Black", "Pink"],
+      "stock": 80,
+      "featured": false
+    }
+  ],
+  "orders": [],
+  "cart": []
+}
